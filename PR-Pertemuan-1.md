@@ -32,7 +32,7 @@ Flutter (berbasis Dart) mengandalkan prinsip OOP (Pemrograman Berbasis Objek):
 
 * Class & Object:
 
-> Flutter membangun UI dengan membuat class (misalnya: MyHomePage extends StatelessWidget).
+> Flutter membangun UI dengan membuat class (misalnya: `MyHomePage` extends `StatelessWidget`).
 
 > Setiap komponen seperti tombol, teks, gambar adalah objek dari suatu class.
 
@@ -40,22 +40,22 @@ Flutter (berbasis Dart) mengandalkan prinsip OOP (Pemrograman Berbasis Objek):
 
 > Data dan logika disembunyikan di dalam class.
 
-> Contoh: Properti TextStyle yang tidak bisa diubah langsung dari luar kecuali melalui setter.
+> Contoh: Properti `TextStyle` yang tidak bisa diubah langsung dari luar kecuali melalui setter.
 
 * Inheritance (Pewarisan):
 
-> Widget dapat mewarisi perilaku widget lainnya.
+> `Widget` dapat mewarisi perilaku widget lainnya.
 
-> Contoh: StatelessWidget dan StatefulWidget adalah turunan dari Widget.
+> Contoh: `StatelessWidget` dan `StatefulWidget` adalah turunan dari `Widget`.
 
 * Polymorphism (Polimorfisme):
 
 > Objek bisa memiliki banyak bentuk tergantung konteks.
 
-> Misalnya, semua widget turunan dari Widget bisa digunakan di mana saja yang menerima Widget.
+> Misalnya, semua `widget` turunan dari Widget bisa digunakan di mana saja yang menerima Widget.
 
 * Abstraction (Abstraksi):
 
 > Pengembang hanya perlu fokus pada logika penting, sementara detail teknis disembunyikan.
 
-> Contoh: Kita bisa menggunakan Text() tanpa tahu detail rendering-nya.
+> Contoh: Kita bisa menggunakan `Text()` tanpa tahu detail rendering-nya.
